@@ -1,4 +1,3 @@
-cat << 'EOF' > docs/02-adduser_argument.md
 # Criando um usuário com argumento posicional
 
 Para criar um usuário passando o nome diretamente na execução do script (sem precisar editar o código), utilize a variável posicional **`$1`** junto com a flag **`-m`** no comando `useradd`.
@@ -23,4 +22,3 @@ sudo useradd -m "\$1"
 * **`sudo`**: executa o comando com privilégios de administrador.
 * **`-m`**: cria o diretório inicial (`/home/usuario`) e copia os arquivos padrão.
 * ![Criação de usuário passando argumento](../imagens/02-adduser.png)
-EOF
